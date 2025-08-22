@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Batalla por Turnos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="game-container">
+    <h1>Juego</h1>
+
+    <div class="player-section">
+        <h2>Héroe</h2>
+        <div class="health-bar-container">
+            <div class="health-bar" id="vida-heroe">100%</div>
+        </div>
+        <button id="ataque-heroe">Atacar al Villano</button>
+    </div>
+
+    <div class="player-section">
+        <h2>Villano</h2>
+        <div class="health-bar-container">
+            <div class="health-bar" id="vida-villano">100%</div>
+        </div>
+        <button id="ataque-villano">Atacar al Héroe</button>
+    </div>
+    
+    <div id="victory-message"></div>
+    <button id="reiniciar" style="margin-top:20px; display:none;">Reiniciar Partida</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
